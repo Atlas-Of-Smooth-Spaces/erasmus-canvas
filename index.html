@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Leonhard Horstmeyer">
+    <title>Canvas - Atlas of Smooth Spaces</title>
+</head>
+<body> 
+  <div id="root" style="position:absolute; top:0px; left:0px; width:9000; height:7300">
+
+  <div id="modal" onclick="hideModal()" style="position: fixed; top: 20px; left: 20px; width: 400px; background-color: rgba(255, 230, 230, 1); border: 2px solid #aaa; display: flex; z-index: 1000; align-items: center; justify-content: center; cursor: pointer; border-radius: 10px;">
+      <div id="modal-content" style="padding: 20px; text-align: justify; border-radius: 8px;">
+      <p>
+        Welcome to our canvas. Please explore the landscape by zooming in and out and moving around. Use Ctrl and Mousewheel or Ctrl and plus or minus to zoom in and out. Use the scrollbars or the mouse to move around.
+      </p>
+      <p style="font-weight: bold;">This message will disappear in 30 seconds or by clicking on it.</p>
+    </div>
+    </div>
+
+    <script>
+        window.onload = function() {  
+            setTimeout(hideModal, 30000); // Hide the modal after 25 seconds
+        };
+    
+        function hideModal() {
+            const modal = document.getElementById('modal');
+            modal.style.display = 'none';
+        }
+    </script>
+    
+    <div style="position:absolute; top:450px;left:200px" width="1000px" height="600px"><image id="Explanation" max-width="1000" height="600" src="./erasmus/explanation.png" alt="Explanation"></image></div>
+    <img id="canvas1" src="./img/riverwithfourislands.svg" viewBox="0 0 9000 7300" style="position: absolute;top: 0;left: 0;"></img>
+    <svg id="canvas" height="7300" width="9000" style="position: absolute;top: 0;left: 0;"></svg>
+    
+    <div style="position:absolute; top:4800px;left:200px; text-align:center" width="1000px" height="600px">
+      <image id="Explanation" src="./erasmus/PicturesZoomKalaidoskop/Picture_1.jpeg" max-width="1000" height="600" alt="Explanation"></image>
+    </div>
+    <div style="position:absolute; top:4800px;left:1220px; text-align:center" width="1000px" height="600px">
+      <image id="Explanation" src="./erasmus/PicturesZoomKalaidoskop/Picture_2.jpeg" max-width="1000" height="600" alt="Explanation"></image>
+    </div>
+    <div style="position:absolute; top:4800px;left:2240px; text-align:center" width="1000px" height="600px">
+      <image id="Explanation" src="./erasmus/PicturesZoomKalaidoskop/Picture_10.jpeg" max-width="1000" height="600" alt="Explanation"></image>
+    </div>
+
+    <div style="position:absolute; top:5420px;left:200px; text-align:center" width="1000px" height="600px">
+      <image id="Explanation" src="./erasmus/PicturesZoomKalaidoskop/Picture_4.jpeg" max-width="1000" height="600" alt="Explanation"></image>
+    </div>
+    <div style="position:absolute; top:5420px;left:1220px; text-align:center" width="1000px" height="600px">
+      <image id="Explanation" src="./erasmus/PicturesZoomKalaidoskop/Picture_5.jpeg" max-width="1000" height="600" alt="Explanation"></image>
+    </div>
+    <div style="position:absolute; top:5420px;left:2240px; text-align:center" width="1000px" height="600px">
+      <image id="Explanation" src="./erasmus/PicturesZoomKalaidoskop/Picture_6.jpeg" max-width="1000" height="600" alt="Explanation"></image>
+    </div>
+
+
+    <div style="position:absolute; top:6040px;left:200px; text-align:center" width="1000px" height="600px">
+      <image id="Explanation" src="./erasmus/PicturesZoomKalaidoskop/Picture_7.jpeg" max-width="1000" height="600" alt="Explanation"></image>
+    </div>
+    <div style="position:absolute; top:6040px;left:1220px; text-align:center" width="1000px" height="600px">
+      <image id="Explanation" src="./erasmus/PicturesZoomKalaidoskop/Picture_8.jpeg" max-width="1000" height="600" alt="Explanation"></image>
+    </div>
+    <div style="position:absolute; top:6040px;left:2240px; text-align:center" width="1000px" height="600px">
+      <image id="Explanation" src="./erasmus/PicturesZoomKalaidoskop/Picture_9.jpeg" max-width="1000" height="600" alt="Explanation"></image>
+    </div>
+    <div  style="border-style: solid; border-width: 2px; border-radius: 0; border-color:  grey; padding: 0px;  top:1480px; left: 5300px; position: absolute; width: 750px; height: 889px; " onclick="()=>{console.log('Bulululul')}">
+      <a href="https://www.researchcatalogue.net/view/590809/601781">
+        <image width="100%" height="100%" id="DorisIngrisch" src="./erasmus/DorisIngrischResearchCatalogueSiteSmaller.png" max-width="1000" height="600" alt="Doris Ingrisch Canvas"></image>
+        <!-- <iframe id="doris" onclick="()=>{console.log('Balalala')}" src="https://openasapp.com/" width="400px" height="600px" name="iframe" title="This is my video" ></iframe> -->
+      </a>
+    </div>
+    
+  </div>
+  <script type="module" src="js/erasmusCanvas.js"></script>
+</body>
+</html>
